@@ -1,0 +1,18 @@
+# Program and test builds
+*.exe
+*.pdb
+bin/
+obj/
+
+# Local runs and recordings
+*.log
+*.mp4
+prag-f10.txt
+statistika.csv
+
+# Local development settings
+.vs/
+*.user
+*.suo
+.env
+.env.*
